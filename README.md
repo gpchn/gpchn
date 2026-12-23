@@ -7,7 +7,7 @@
 - 🎓 高三 / 自学编程 7 年
 - ⏳ 平时是学生，假期是全栈开发者，永远在奋斗的路上
 - 🐍 Python 为主，偶尔写写别的
-- 🔭 什么都喜欢研究，最近在学操作系统和分布式
+- 🔭 什么都喜欢研究，最近在学 软件工程、Vibe Coding
 - 📫 邮箱：gprogrammer@163.com
 - ⏰ 高三学业繁忙，更新节奏较慢
 
@@ -84,6 +84,8 @@
 
 ### 🚀 精选项目
 
+- **[ncm转mp3](https://github.com/gpchn/ncm2mp3)** - 多格式音频转换工具，已上架 uTools，支持 38 种格式并保留封面与标签，约 4,600+ 用户使用（h5 + c3 + js）
+- **[Notable](https://github.com/gpchn/Notable)** - 面向 Windows 的本地优先个人知识工作台。数据默认只存本机 SQLite，支持 Markdown、双链、看板、知识图谱，以及可关闭的 AI 助手 / AI 导学 / MCP 扩展（Rust + Tauri + Vue）
 - **[pico-ereader](https://github.com/gpchn/pico-ereader)** – Pico 小说阅读器，从零开始的完整制作教程（MicroPython）
 - **[BiliMusiq](https://github.com/gpchn/BiliMusiq)** – 基于哔哩哔哩的音乐播放器（Rust + Tauri + Vue）
 - **[QriaRSS](https://github.com/gpchn/QriaRSS)** – 简洁的 RSS 阅读器（Python + PyWebview）
